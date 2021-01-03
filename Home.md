@@ -2,7 +2,7 @@
 
 To get started, download this repository to your local machine. To use any of the branches, build with Visual Studio. For example, if you prefer C#, compile the Load and Proc modules in the CSharp folder.
 
-Out of the box, the Load module will install 10 millions rows of data into a predefined table (see the createdb script in the SQL directory) on the database server. After completing the load, verify that the database table has 10 million rows, then install the stored procedures (also in the SQL folder). Next, run the Proc module to perform a 50-50 mix of predefined update and select transactions using the procedures. 
+Out of the box, the Load module will install 10 millions rows of data into a predefined table (see the createdb script in the SQL directory) on the database server. After completing the load, verify that the database table has 10 million rows (e.g.: `select count(*) from TestTransaction;`), then install the stored procedures (also in the SQL folder). Next, run the Proc module to perform a 50-50 mix of predefined update and select transactions using the procedures. 
 
 When you are ready to increase the transaction rate, you can do that in a combination of four ways: 1) increase the thread instance count, 2) reduce the interval time, 3) increase the number of application instances, and/or 4) run the Proc executable on additional computers. 
 
