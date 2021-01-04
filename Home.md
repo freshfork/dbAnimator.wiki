@@ -2,11 +2,11 @@
 
 To get started, download this repository to your local machine. To use any of the branches, build with Visual Studio. For example, if you prefer C#, compile the Load and Proc modules in the CSharp folder.
 
-Out of the box, the Load module will install 10 millions rows of data into a predefined table (see the createdb script in the SQL directory) on the database server. After completing the load, verify that the database table has 10 million rows (e.g.: `select count(*) from TestTransaction;`), then install the stored procedures (also in the SQL folder). Next, run the Proc module to perform a 50-50 mix of predefined update and select transactions using the procedures. 
+Out of the box, the Load module will install 10 millions rows of data into a predefined table on a specified SQL Server (see the createdb script in the SQL directory). After completing the load, verify that the database table has 10 million rows (e.g.: `select count(*) from TestTransaction;`), then install the stored procedures (also in the SQL folder). Next, run the Proc module to perform a 50-50 mix of predefined update and select transactions using the procedures. Verify its operation by checking the TestTransaction table for increasing non-zero amounts. (Again, the SQL directory has a query for that.)
 
-When you are ready to increase the transaction rate, you can do that in a combination of four ways: 1) increase the thread instance count, 2) reduce the interval time, 3) increase the number of application instances, and/or 4) run the Proc executable on additional computers. 
+When you are ready to increase the transaction rate, you can do that in a combination of four ways: 1) increase the thread instance count, 2) reduce the interval _think_ time, 3) increase the number of application instances, and/or 4) run the Proc executable on additional computers. 
 
-By default, the Load and Proc modules are designed with an expectation of 10 million rows of data in the TestTransaction table. If this number is adjusted in Load for any reason, then a corresponding change must be made in Proc, such that the selection/update transactions continue to match valid rows.
+By default, the Load and Proc modules are designed with an expectation of 10 million rows of data in the TestTransaction table. If this number is adjusted in Load for any reason, then a corresponding change must be made in Proc, such that the selection/update transactions continue to match valid rows. For instance, if you wish to reduce the row count to 3 million, be sure to re-synchronize the code in the Load and Proc modules.
 
 #### SQL Helper Scripts
 
