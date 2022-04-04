@@ -29,3 +29,5 @@ If attempting to connect to a Windows server from a Macintosh, you may specify t
 Does this repository contain the original Database Hammer (DBHammer) code? No, but the VB6 folder contains an updated variant of the original with several improvements and additions.
 
 Can I establish workload benchmarks with this tool? Yes, check [here](../wiki/Application-References) for published technical reports which utilized the earlier version (v6.1).
+
+Where can I find VB6? Check [here](https://winworldpc.com/product/microsoft-visual-bas/60)
