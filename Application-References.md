@@ -1,8 +1,12 @@
 ### Database Hammer Application References
 
+P. Ghazizadeh, Resource Allocation in Vehicular Cloud Computing, Doctoral dissertation, 2014 [Download](https://digitalcommons.odu.edu/cgi/viewcontent.cgi?article=1056&context=computerscience_etds)
+
 A. Voellm, Cloud Benchmarking, Presented at HPTS, 2013 [Download](http://www.hpts.ws/papers/2013/CloudBenchmarkingFighttheblackhole.pdf)
 
 Providing High Availability and Disaster Recovery in a Multi-Site Virtual Environment, Solution Blueprint Whitepaper, Microsoft Corporation, 2010 [Download](http://hosteddocs.ittoolbox.com/solution_blueprint.pdf)
+
+Virtualizing Microsoft SQL Server 2008 with Citrix XenServer, White paper, Citrix Systems, Inc., 2009 [Link](https://www.slideshare.net/webhostingguy/virtualizing-microsoft-sql-server-2008-with-citrix-xenserver-3624984)
 
 N. Bhatia, Performance Evaluation of AMD RVI Hardware Assist, VMware, Inc., 2009 [Download](https://www.cs.miami.edu/home/burt/learning/Csc521.121/docs/RVI_performance.pdf)
 
