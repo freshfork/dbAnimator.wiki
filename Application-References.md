@@ -6,7 +6,7 @@ A. Voellm, Cloud Benchmarking, Presented at HPTS, 2013 [Download](http://www.hpt
 
 Providing High Availability and Disaster Recovery in a Multi-Site Virtual Environment, Solution Blueprint Whitepaper, Microsoft Corporation, 2010 [Download](http://hosteddocs.ittoolbox.com/solution_blueprint.pdf)
 
-Virtualizing Microsoft SQL Server 2008 with Citrix XenServer, White paper, Citrix Systems, Inc., 2009 [Link](https://www.slideshare.net/webhostingguy/virtualizing-microsoft-sql-server-2008-with-citrix-xenserver-3624984)
+Virtualizing Microsoft SQL Server 2008 with Citrix XenServer, White paper, Citrix Systems, Inc., 2009 [Download](https://github.com/freshfork/dbAnimator/raw/7e701c5ad4c960b04bfcebe82dfdfc20fccfbce4/img/2009-Virtualizing-Microsoft-SQL-Server-2008-with-Citrix-XenServer.pdf)
 
 N. Bhatia, Performance Evaluation of AMD RVI Hardware Assist, VMware, Inc., 2009 [Download](https://www.cs.miami.edu/home/burt/learning/Csc521.121/docs/RVI_performance.pdf)
 
